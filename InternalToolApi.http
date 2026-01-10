@@ -1,0 +1,6 @@
+@InternalToolApi_HostAddress = http://localhost:5182
+
+GET {{InternalToolApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
