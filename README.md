@@ -27,6 +27,7 @@ Business logic and internal company projects are not included due to confidentia
 
 ---
 
-Run locally:
+## How to run
 ```bash
-dotnet run
+dotnet restore
+dotnet run --urls "http://localhost:5190"
